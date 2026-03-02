@@ -1,0 +1,9 @@
+# SOC-SIEM-Homelab
+Security Operations Center homelab designed to simulate attack and defensive techniques.
+The lab consists of 6 VM's:
+1. OPNsense (Firewall/Routing)
+2. Wazuh (SIEM)
+3. Windows Server 2022 (AD DS + DNS + File & Storage)
+4. Windows 11 client
+5. Ubuntu Client ( Acts as jumpbox for MGMT network devices)
+6. Parrot Security OS (Attacker Machine)
