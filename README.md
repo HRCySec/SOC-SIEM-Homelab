@@ -1,6 +1,6 @@
 # SOC-SIEM-Homelab
 
-# Project Overview
+## Project Overview
 Security Operations Center homelab designed to simulate attack and defensive techniques.
 The lab consists of 6 VM's:
 1. OPNsense (Firewall/Routing)
